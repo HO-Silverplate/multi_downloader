@@ -1,6 +1,16 @@
 # CHANGELOG
 
-## [LATEST] 2026/10/27 - [v1.3.20.1](https://github.com/HO-Silverplate/multi_downloader/releases/tag/v1.3.20.1)
+## [LATEST] 2026/12/27 - [v1.3.21.1](https://github.com/HO-Silverplate/multi_downloader/releases/tag/v1.3.20.1)
+
+### NOTE
+
+* DRM이 적용된 방송에 대한 녹화 시도를 제한합니다.
+
+### CHANGE
+
+* `DOWNLOAD` | DRM이 적용된 방송의 녹화 시도를 제한합니다.
+
+## 2026/10/27 - [v1.3.20.1](https://github.com/HO-Silverplate/multi_downloader/releases/tag/v1.3.20.1)
 
 ### NOTE
 
